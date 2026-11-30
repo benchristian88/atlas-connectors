@@ -1,5 +1,7 @@
 # Sequence-one bootstrap operator runbook
 
+> Historical sequence-one runbook. Use the [maintainer guide](../../docs/maintainers/publication.md) for current publication. Bootstrap is closed.
+
 Status: **Provider-side sequence-1 bootstrap completed; bootstrap operation disabled;
 immutable catalogue publication active.** Independent Atlas consumer verification
 and acceptance remain outstanding; Atlas B3 remote installation is not ready.
