@@ -1,9 +1,11 @@
 # Controlled Connector package publication
 
+> For current operations, see the [maintainer guide](../../docs/maintainers/publication.md). This reviewed reference preserves the package request, release verification and recovery contracts, along with dated rollout and approval records. Check hosted settings and obtain fresh approval for each operation.
+
 **Phase 4B.7 preparation update:** the separate
 [`0.2.2` overlay](../../connectors/proxmox/releases/0.2.2/README.md) and recipe entry
 are now locally prepared for human review. The
-[A–J engineering report](../../docs/phase-4b7-proxmox-0.2.2-preparation.md) records
+[A–J engineering report](../../docs/history/phase-4b7-proxmox-0.2.2-preparation.md) records
 local checks and outstanding gates. No exact merged release source P or
 authoritative publication digest D is assigned. Keep
 `CONNECTOR_PUBLICATION_ENABLED=false` throughout preparation. Human-reviewed PR
@@ -68,9 +70,9 @@ No Workflows Write expansion or conditional permission bypass is authorized.
 ## Qualified S4, proposed trust activation and future clean release
 
 The [implementation report](../../docs/phase-4b4-draft-staging-recovery.md) preserves
-the engine handoff; the [repinning A–J report](../../docs/phase-4b5-s4-repinning.md)
+the engine handoff; the [repinning A–J report](../../docs/history/phase-4b5-s4-repinning.md)
 records historical disabled qualification preparation. The
-[activation preparation A–J report](../../docs/phase-4b6-s4-activation-preparation.md)
+[activation preparation A–J report](../../docs/history/phase-4b6-s4-activation-preparation.md)
 records the current proposal and remaining approvals. Package **S4** below means exact
 `dc79af8e3115e263c267989dfa9ba72599c25463`, distinct from frozen **catalogue S4**
 `2dd1ffcd2f5677dc35bdbc8f68ea28275c91c285`. No action below is authorized by

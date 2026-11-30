@@ -84,7 +84,7 @@ S2 `c2b4ecb493160f0226b1724aa688d0f436d51489`. Its SHA-pinned signer URI explain
 the previous main-ref certificate mismatch corrected by PR #41. Original subject
 bytes and hosted gh output were not exported; the exact hosted CLI exit status
 cannot be independently established. See the unchanged
-[certificate qualification](phase-4b2-sigstore-qualification.md).
+[certificate qualification](../phase-4b2-sigstore-qualification.md).
 
 The historical policy model explicitly uses S2; prospective S3 certificate/CLI
 models are synthetic and cannot establish cryptographic or hosted acceptance.
@@ -192,5 +192,5 @@ change, secret access or live App token mint occurred. GitHub activity was GET-o
 Review the local diff, then manually commit/push/open the S3 pinning PR. Require
 security review and successful Python 3.12 `validate` on that PR before merging.
 Only after merge may the owner perform the separately authorized configuration
-and genuine acceptance procedure in the [runbook](../catalogue/publication/connector-packages.md).
+and genuine acceptance procedure in the [runbook](../../catalogue/publication/connector-packages.md).
 Neither local pinning nor future acceptance grants publication authority.

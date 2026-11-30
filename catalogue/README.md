@@ -1,5 +1,7 @@
 # Official Connector Catalogue maintenance
 
+> For current operations, see the [maintainer guide](../docs/maintainers/publication.md). The active workflow uses the [successor registry](candidate-v2/). The sections below describe the historical sequence-one registry and its publication context.
+
 Phase 4B prepares **Proxmox 0.2.1** through the existing tag build, explicit
 version metadata and independent package verification. It does not add a registry
 entry or allocate/publish sequence 2. See the

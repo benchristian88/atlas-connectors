@@ -158,7 +158,7 @@ owner-operated gates. No genuine positive package certificate was fabricated.
 
 ## H. Acceptance readiness
 
-The [operator runbook](../catalogue/publication/connector-packages.md) separates
+The [operator runbook](../../catalogue/publication/connector-packages.md) separates
 the failed S run, merged S2 correction, local pinning and pending genuine signing
 qualification. It records owner-reported environment/protection/variable state
 without presenting it as independently authenticated privileged verification.

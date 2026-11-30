@@ -1,5 +1,7 @@
 # Atlas consumer handoff — P1 single-maintainer authorization
 
+> Historical sequence-one consumer handoff and successor design notes. The [maintainer guide](../../docs/maintainers/publication.md) describes current producer operations.
+
 Current Catalogue 2 development handoff: the
 [durable evidence contract candidate](durable-evidence.md) preserves original
 preflight/bundle/policy bytes in a proposed seven-asset future release. The

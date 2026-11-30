@@ -1,5 +1,7 @@
 # Lean V2 signed publication preflight
 
+> Historical verifier architecture and sequence-one evidence. The [maintainer guide](maintainers/publication.md) describes current package and Catalogue operations.
+
 Status: **S4 signer accepted; provider-side sequence-1 bootstrap completed;
 bootstrap operation disabled; immutable catalogue publication active.**
 Independent Atlas consumer verification and acceptance remain outstanding; Atlas B3

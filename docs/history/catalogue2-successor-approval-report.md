@@ -13,9 +13,9 @@ revision S, adopt a workflow, authorize signing/publication, or approve remote
 executable installation.
 
 This report supersedes the approval-unset statements in the historical
-[completion report](catalogue2-completion-engineering-report.md),
-[remediation report](catalogue2-security-remediation-report.md) and
-[Phase 1 contract](../catalogue/publication/durable-evidence.md) for this producer
+[completion report](../catalogue2-completion-engineering-report.md),
+[remediation report](../catalogue2-security-remediation-report.md) and
+[Phase 1 contract](../../catalogue/publication/durable-evidence.md) for this producer
 record only. Their historical evidence and security controls are retained.
 Atlas consumer approval records are outside this change.
 

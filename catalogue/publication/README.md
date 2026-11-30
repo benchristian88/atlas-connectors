@@ -1,5 +1,7 @@
 # Catalogue 2 workflow adoption and historical Lean V2 runbook
 
+> For current operations, see the [maintainer guide](../../docs/maintainers/publication.md). The sections below preserve the workflow adoption and sequence-one runbook at their original anchors. Treat settings, authority and availability statements below as historical.
+
 ## Current source state — publication disabled
 
 The two existing active workflow files now select the seven-asset Catalogue 2
@@ -44,7 +46,7 @@ state, not the adopted Catalogue 2 workflows. Do not use these procedures to
 operate the successor. The immutable S4 templates under `tools/templates` and
 archived trust fixture preserve those exact earlier controls.
 
-Phase 4B.1 [security acceptance](../../docs/phase-4b1-security-acceptance.md) concluded
+Phase 4B.1 [security acceptance](../../docs/history/phase-4b1-security-acceptance.md) concluded
 **GO FOR PR for preparation only**. Phase 4B.2 now locally implements the separate
 [package publication mechanism](connector-packages.md) for review. Execution is
 disabled. PR2 pins its reviewed implementation to
